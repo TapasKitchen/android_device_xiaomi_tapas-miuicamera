@@ -14,9 +14,22 @@ allow platform_app_36 vendor_camera_data_file:file { getattr open read };
 
 allow platform_app_36 app_data_file:file execute;
 
+# The app loads Xiaomi's camera libraries from /vendor/lib64
+typeattribute platform_app_36 system_executes_vendor_violators;
+allow platform_app_36 vendor_file:dir watch;
+allow platform_app_36 vendor_file:file { execute getattr map open read };
+allow platform_app_36 adsprpcd_file:file { getattr open read };
+
+# Camera algorithm HALs
+hal_client_domain(platform_app_36, hal_misys)
+hal_client_domain(platform_app_36, hal_quickcamera)
+
 # Properties
+get_prop(platform_app_36, qemu_hw_prop)
 get_prop(platform_app_36, vendor_audio_prop)
 get_prop(platform_app_36, vendor_camera_p3enable_prop)
+get_prop(platform_app_36, vendor_camera_prop)
 get_prop(platform_app_36, vendor_camera_sensor_prop)
 get_prop(platform_app_36, vendor_display_prop)
+get_prop(platform_app_36, vendor_displayfeature_prop)
 get_prop(platform_app_36, vendor_panel_info_prop)
