@@ -45,11 +45,11 @@ diff -urN MiuiCamera_og/smali_classes4/com/xiaomi/camera/parallelservice/provide
 -
 -    invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 -
--    invoke-static {}, Ljd/b;->q2()Ljd/b;
+-    invoke-static {}, Lqb/b;->q2()Lqb/b;
 -
 -    move-result-object v0
 -
--    invoke-virtual {v0}, Ljd/b;->C2()Z
+-    invoke-virtual {v0}, Lqb/b;->C2()Z
 -
 -    move-result v0
 -
