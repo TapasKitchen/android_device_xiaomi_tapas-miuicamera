@@ -1,0 +1,12 @@
+diff --git MiuiCamera/smali_classes4/ꘔꘘꘚꙙꘚꘞꙙꘓꘒꘁꘞꘔꘒꙙ꘣ꘖꘇꘖꘄ.smali MiuiCamera/smali_classes4/ꘔꘘꘚꙙꘚꘞꙙꘓꘒꘁꘞꘔꘒꙙ꘣ꘖꘇꘖꘄ.smali
+--- MiuiCamera/smali_classes4/ꘔꘘꘚꙙꘚꘞꙙꘓꘒꘁꘞꘔꘒꙙ꘣ꘖꘇꘖꘄ.smali
++++ MiuiCamera/smali_classes4/ꘔꘘꘚꙙꘚꘞꙙꘓꘒꘁꘞꘔꘒꙙ꘣ꘖꘇꘖꘄ.smali
+@@ -221,7 +221,7 @@
+ .method public J1()I
+     .locals 0
+ 
+-    const/4 p0, 0x2
++    const/4 p0, 0x3
+ 
+     return p0
+ .end method
